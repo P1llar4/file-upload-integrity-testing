@@ -1,0 +1,8 @@
+Historical terminal transcript excerpt supplied by user, November 30, 2026. Temporary endpoint and upload ID omitted. Not a new test run.
+
+PASS HTTP 201
+0949805e330a132d100ec6599ff59a4cccfe7fc21906b7854e6c1d988277ca2c  original.txt
+0949805e330a132d100ec6599ff59a4cccfe7fc21906b7854e6c1d988277ca2c  download.txt
+PASS byte-identical download and headers
+PASS HTTP 200
+PASS HTTP 200

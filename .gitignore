@@ -1,0 +1,15 @@
+# Never publish operational or personal records.
+.env
+.env.*
+!.env.example
+private/
+raw-data/
+backups/
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.sqlite*
+__pycache__/
+.DS_Store
